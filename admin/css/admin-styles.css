@@ -1,0 +1,210 @@
+/* ============================================================
+   Coheto Orders Chat - For WooCommerce — Admin Styles
+   ============================================================ */
+
+.coheto-orders-settings-wrap {
+    max-width: 1200px;
+    margin: 20px 0;
+}
+
+.coheto-orders-settings-wrap h1 {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+    gap: 8px;
+}
+
+.coheto-orders-nav-tabs {
+    margin-bottom: 20px;
+}
+
+.coheto-orders-settings-container {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.coheto-orders-settings-main {
+    flex: 1;
+    background: #fff;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .1);
+    min-width: 0;
+}
+
+.coheto-orders-settings-sidebar {
+    width: 300px;
+    flex-shrink: 0;
+}
+
+/* Sidebar boxes */
+.coheto-orders-sidebar-box {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .1);
+}
+
+.coheto-orders-sidebar-box h3 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f0f0;
+    font-size: 14px;
+}
+
+/* Phone field */
+.coheto-orders-phone-field {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.coheto-orders-country-select {
+    min-width: 180px;
+}
+
+.coheto-orders-phone-preview {
+    display: inline-block;
+    margin-top: 4px;
+    color: #555;
+    font-size: 13px;
+}
+
+/* Test Connection */
+.coheto-orders-test-connection {
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#coheto-orders-test-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#coheto-orders-test-btn::before {
+    content: "📱";
+}
+
+.coheto-orders-test-result {
+    font-size: 13px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.coheto-orders-test-success {
+    background: #d1e7dd;
+    color: #0a3622;
+    border: 1px solid #a3cfbb;
+}
+
+.coheto-orders-test-error {
+    background: #f8d7da;
+    color: #58151c;
+    border: 1px solid #f1aeb5;
+}
+
+/* Message preview */
+.coheto-orders-message-preview {
+    margin-top: 14px;
+    padding: 14px;
+    background: #f9f9f9;
+    border-left: 3px solid #25D366;
+}
+
+.coheto-orders-preview-label {
+    margin: 0 0 8px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    color: #777;
+}
+
+.coheto-orders-preview {
+    padding: 12px;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    font-size: 13px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    min-height: 60px;
+    color: #333;
+}
+
+/* Checklist */
+.coheto-orders-checklist {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.coheto-orders-checklist li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+    font-size: 13px;
+}
+
+.coheto-orders-sidebar-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* Stats box */
+.coheto-orders-stats {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+}
+
+.coheto-orders-stats h3 {
+    color: #fff;
+    border-bottom-color: rgba(255, 255, 255, .2);
+}
+
+.coheto-orders-stat-item {
+    text-align: center;
+    padding: 16px 0;
+}
+
+.coheto-orders-stat-number {
+    display: block;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.coheto-orders-stat-label {
+    display: block;
+    margin-top: 8px;
+    opacity: .9;
+    font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+    .coheto-orders-settings-container {
+        flex-direction: column;
+    }
+
+    .coheto-orders-settings-sidebar {
+        width: 100%;
+    }
+
+    .coheto-orders-phone-field {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .coheto-orders-country-select,
+    .coheto-orders-phone-field .regular-text {
+        width: 100%;
+    }
+}

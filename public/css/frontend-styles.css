@@ -1,0 +1,156 @@
+/**
+ * Coheto Orders Chat - For WooCommerce — Frontend Styles
+ *
+ * @package Coheto_Orders_Chat
+ * @since   1.0.0
+ */
+
+.coheto-orders-redirect-container {
+    margin: 30px 0;
+    padding: 30px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.coheto-orders-redirect-notice {
+    margin-bottom: 30px;
+}
+
+.coheto-orders-redirect-icon {
+    margin-bottom: 20px;
+}
+
+.coheto-orders-redirect-notice h3 {
+    margin: 0 0 10px;
+    font-size: 24px;
+    color: #333;
+}
+
+.coheto-orders-redirect-countdown {
+    font-size: 18px;
+    color: #666;
+    margin: 10px 0;
+}
+
+#coheto-orders-countdown {
+    font-weight: bold;
+    color: #25D366;
+    font-size: 28px;
+}
+
+.coheto-orders-redirect-description {
+    color: #888;
+    font-size: 14px;
+}
+
+/* WhatsApp Button */
+.coheto-orders-whatsapp-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 30px;
+    background: #25D366;
+    color: #fff !important;
+    text-decoration: none !important;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, .3);
+}
+
+.coheto-orders-whatsapp-button:hover {
+    background: #128C7E;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(37, 211, 102, .4);
+}
+
+.coheto-orders-whatsapp-button:active {
+    transform: translateY(0);
+}
+
+.coheto-orders-whatsapp-button svg {
+    flex-shrink: 0;
+}
+
+/* Fallback */
+.coheto-orders-fallback-button {
+    margin-top: 0;
+}
+
+.coheto-orders-fallback-help {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #888;
+}
+
+.coheto-orders-fallback-highlighted .coheto-orders-fallback-help {
+    color: #333;
+    font-weight: 500;
+}
+
+/* Animations */
+@keyframes coheto-orders-pulse {
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.coheto-orders-redirect-icon svg {
+    animation: coheto-orders-pulse 2s infinite;
+}
+
+.coheto-orders-fallback-highlighted .coheto-orders-whatsapp-button {
+    animation: coheto-orders-pulse 1.2s ease-in-out infinite;
+    box-shadow: 0 0 0 4px rgba(37, 211, 102, .3);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .coheto-orders-redirect-container {
+        padding: 20px;
+    }
+
+    .coheto-orders-redirect-notice h3 {
+        font-size: 20px;
+    }
+
+    .coheto-orders-whatsapp-button {
+        padding: 12px 24px;
+        font-size: 14px;
+    }
+
+    #coheto-orders-countdown {
+        font-size: 24px;
+    }
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+    .coheto-orders-redirect-container {
+        background: #1a1a1a;
+    }
+
+    .coheto-orders-redirect-notice h3 {
+        color: #fff;
+    }
+
+    .coheto-orders-redirect-countdown {
+        color: #ccc;
+    }
+
+    .coheto-orders-redirect-description,
+    .coheto-orders-fallback-help {
+        color: #999;
+    }
+
+    .coheto-orders-fallback-highlighted .coheto-orders-fallback-help {
+        color: #e5e7eb;
+    }
+}

@@ -1,0 +1,1203 @@
+# Copyright (C) 2026 Coheto / SoftCoheto
+# This file is distributed under the same license as Coheto Orders Chat - For WooCommerce.
+msgid ""
+msgstr ""
+"Project-Id-Version: Coheto Orders Chat - For WooCommerce 1.1.0\n"
+"Report-Msgid-Bugs-To: https://softcoheto.com/support\n"
+"POT-Creation-Date: 2026-11-20 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: coheto-orders-chat\n"
+
+#: admin/views/settings-page.php:16
+msgid "Coheto Orders Chat Pro - For WooCommerce"
+msgstr ""
+
+#: admin/views/settings-page.php:17 includes/class-admin.php:42
+msgid "Coheto Orders Chat - For WooCommerce"
+msgstr ""
+
+#: admin/views/settings-page.php:37
+msgid "WhatsApp Orders Settings Sections"
+msgstr ""
+
+#: admin/views/settings-page.php:66
+msgid "Save Settings"
+msgstr ""
+
+#: admin/views/settings-page.php:76
+msgid "Quick Start"
+msgstr ""
+
+#: admin/views/settings-page.php:78
+msgid "Select your country and enter your WhatsApp number."
+msgstr ""
+
+#: admin/views/settings-page.php:79
+msgid "Customize the message template with the available variables."
+msgstr ""
+
+#: admin/views/settings-page.php:80
+msgid "Click \"Test Connection\" to verify everything works."
+msgstr ""
+
+#: admin/views/settings-page.php:81
+msgid "Save settings and place a test order."
+msgstr ""
+
+#: admin/views/settings-page.php:88
+msgid "Statistics"
+msgstr ""
+
+#: admin/views/settings-page.php:91
+msgid "Orders processed with WhatsApp"
+msgstr ""
+
+#: admin/views/settings-page.php:98
+msgid "Need Help?"
+msgstr ""
+
+#: admin/views/settings-page.php:100
+msgid "Visit SoftCoheto for documentation, support, and Pro add-on details."
+msgstr ""
+
+#: admin/views/settings-page.php:105
+msgid "Documentation"
+msgstr ""
+
+#: admin/views/settings-page.php:110
+msgid "Get Pro"
+msgstr ""
+
+#: coheto-orders-chat.php:84
+msgid "Coheto Orders Chat - For WooCommerce requires WooCommerce to be installed and active."
+msgstr ""
+
+#: coheto-orders-chat.php:120
+msgid "Coheto Orders Chat - For WooCommerce requires WooCommerce to be installed and active. Please install WooCommerce first."
+msgstr ""
+
+#: coheto-orders-chat.php:121
+msgid "Plugin Activation Error"
+msgstr ""
+
+#: includes/class-admin.php:43
+msgid "WhatsApp Orders"
+msgstr ""
+
+#: includes/class-admin.php:58
+msgid "General Settings"
+msgstr ""
+
+#: includes/class-admin.php:133
+msgid "WhatsApp Configuration"
+msgstr ""
+
+#: includes/class-admin.php:134
+msgid "Store WhatsApp Number"
+msgstr ""
+
+#: includes/class-admin.php:135
+msgid "Message Template"
+msgstr ""
+
+#: includes/class-admin.php:138
+msgid "Redirect Settings"
+msgstr ""
+
+#: includes/class-admin.php:139
+msgid "Auto Redirect"
+msgstr ""
+
+#: includes/class-admin.php:140
+msgid "Redirect Delay (seconds)"
+msgstr ""
+
+#: includes/class-admin.php:141
+msgid "Fallback Button"
+msgstr ""
+
+#: includes/class-admin.php:142
+msgid "Thank You Page Title"
+msgstr ""
+
+#: includes/class-admin.php:143
+msgid "Thank You Page Message"
+msgstr ""
+
+#: includes/class-admin.php:144
+msgid "WhatsApp Button Text"
+msgstr ""
+
+#: includes/class-admin.php:145
+msgid "Countdown Message"
+msgstr ""
+
+#: includes/class-admin.php:146
+msgid "Fallback Help Text"
+msgstr ""
+
+#. translators: %s: the phone number the user entered
+#: includes/class-admin.php:181 includes/class-admin.php:419
+msgid "The phone number \"%s\" is invalid. Please include a country code (e.g. +15551234567)."
+msgstr ""
+
+#: includes/class-admin.php:217
+msgid "Configure your store WhatsApp number and the message sent to customers."
+msgstr ""
+
+#: includes/class-admin.php:222
+msgid "Control how customers are redirected to WhatsApp after checkout."
+msgstr ""
+
+#: includes/class-admin.php:245
+msgid "Select your country and enter the number without the leading zero."
+msgstr ""
+
+#: includes/class-admin.php:248 includes/class-admin.php:468
+msgid "Full number:"
+msgstr ""
+
+#: includes/class-admin.php:257 includes/class-admin.php:469
+msgid "Test Connection"
+msgstr ""
+
+#: includes/class-admin.php:272
+msgid "Available variables (will be sent to WhatsApp):"
+msgstr ""
+
+#: includes/class-admin.php:280
+msgid "Tip: Wrap text in *asterisks* for bold formatting in WhatsApp."
+msgstr ""
+
+#: includes/class-admin.php:283
+msgid "Live Preview:"
+msgstr ""
+
+#: includes/class-admin.php:296
+msgid "Automatically redirect customers to WhatsApp after order confirmation."
+msgstr ""
+
+#: includes/class-admin.php:309
+msgid "Seconds before the automatic redirect fires (0–20). Set to 0 for immediate redirect."
+msgstr ""
+
+#: includes/class-admin.php:321
+msgid "Show a WhatsApp button on the order-received page (recommended)."
+msgstr ""
+
+#: includes/class-admin.php:324
+msgid "The button is always visible and lets customers open WhatsApp manually if the auto-redirect fails."
+msgstr ""
+
+#: includes/class-admin.php:336
+msgid "Main title displayed on the redirect page."
+msgstr ""
+
+#: includes/class-admin.php:348
+msgid "Additional explanation text displayed under the title."
+msgstr ""
+
+#: includes/class-admin.php:358
+msgid "Text displayed on the WhatsApp button."
+msgstr ""
+
+#: includes/class-admin.php:369
+msgid "Use %s for the countdown number."
+msgstr ""
+
+#: includes/class-admin.php:380
+msgid "Text shown under the button if auto-redirect fails."
+msgstr ""
+
+#: includes/class-admin.php:392
+msgid "Unauthorized."
+msgstr ""
+
+#: includes/class-admin.php:407
+msgid "Please enter a WhatsApp phone number first."
+msgstr ""
+
+#: includes/class-admin.php:425
+msgid "Coheto Orders Chat - For WooCommerce test message: your WhatsApp connection is working correctly!"
+msgstr ""
+
+#: includes/class-admin.php:470
+msgid "Opening WhatsApp…"
+msgstr ""
+
+#: includes/class-admin.php:471
+msgid "WhatsApp opened in a new tab."
+msgstr ""
+
+#: includes/class-admin.php:472
+msgid "Unknown error."
+msgstr ""
+
+#: includes/class-admin.php:473
+msgid "Network error. Please try again."
+msgstr ""
+
+#: includes/class-admin.php:474
+msgid "Error: "
+msgstr ""
+
+#: includes/class-admin.php:476
+msgid "John Doe"
+msgstr ""
+
+#: includes/class-admin.php:479
+msgid "Product A x2, Product B x1"
+msgstr ""
+
+#: includes/class-admin.php:480 includes/class-admin.php:481
+msgid "123 Main St, City"
+msgstr ""
+
+#: includes/class-admin.php:482
+msgid "Credit Card"
+msgstr ""
+
+#: includes/class-admin.php:493
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:503
+msgid "Afghanistan"
+msgstr ""
+
+#: includes/class-admin.php:504
+msgid "Albania"
+msgstr ""
+
+#: includes/class-admin.php:505
+msgid "Algeria"
+msgstr ""
+
+#: includes/class-admin.php:506
+msgid "American Samoa"
+msgstr ""
+
+#: includes/class-admin.php:507
+msgid "Andorra"
+msgstr ""
+
+#: includes/class-admin.php:508
+msgid "Angola"
+msgstr ""
+
+#: includes/class-admin.php:509
+msgid "Anguilla"
+msgstr ""
+
+#: includes/class-admin.php:510
+msgid "Antigua and Barbuda"
+msgstr ""
+
+#: includes/class-admin.php:511
+msgid "Argentina"
+msgstr ""
+
+#: includes/class-admin.php:512
+msgid "Armenia"
+msgstr ""
+
+#: includes/class-admin.php:513
+msgid "Aruba"
+msgstr ""
+
+#: includes/class-admin.php:514
+msgid "Australia"
+msgstr ""
+
+#: includes/class-admin.php:515
+msgid "Austria"
+msgstr ""
+
+#: includes/class-admin.php:516
+msgid "Azerbaijan"
+msgstr ""
+
+#: includes/class-admin.php:517
+msgid "Bahamas"
+msgstr ""
+
+#: includes/class-admin.php:518
+msgid "Bahrain"
+msgstr ""
+
+#: includes/class-admin.php:519
+msgid "Bangladesh"
+msgstr ""
+
+#: includes/class-admin.php:520
+msgid "Barbados"
+msgstr ""
+
+#: includes/class-admin.php:521
+msgid "Belarus"
+msgstr ""
+
+#: includes/class-admin.php:522
+msgid "Belgium"
+msgstr ""
+
+#: includes/class-admin.php:523
+msgid "Belize"
+msgstr ""
+
+#: includes/class-admin.php:524
+msgid "Benin"
+msgstr ""
+
+#: includes/class-admin.php:525
+msgid "Bermuda"
+msgstr ""
+
+#: includes/class-admin.php:526
+msgid "Bhutan"
+msgstr ""
+
+#: includes/class-admin.php:527
+msgid "Bolivia"
+msgstr ""
+
+#: includes/class-admin.php:528
+msgid "Bosnia and Herzegovina"
+msgstr ""
+
+#: includes/class-admin.php:529
+msgid "Botswana"
+msgstr ""
+
+#: includes/class-admin.php:530
+msgid "Brazil"
+msgstr ""
+
+#: includes/class-admin.php:531
+msgid "British Indian Ocean Territory"
+msgstr ""
+
+#: includes/class-admin.php:532
+msgid "British Virgin Islands"
+msgstr ""
+
+#: includes/class-admin.php:533
+msgid "Brunei"
+msgstr ""
+
+#: includes/class-admin.php:534
+msgid "Bulgaria"
+msgstr ""
+
+#: includes/class-admin.php:535
+msgid "Burkina Faso"
+msgstr ""
+
+#: includes/class-admin.php:536
+msgid "Burundi"
+msgstr ""
+
+#: includes/class-admin.php:537
+msgid "Cambodia"
+msgstr ""
+
+#: includes/class-admin.php:538
+msgid "Cameroon"
+msgstr ""
+
+#: includes/class-admin.php:539
+msgid "Canada / USA"
+msgstr ""
+
+#: includes/class-admin.php:540
+msgid "Cape Verde"
+msgstr ""
+
+#: includes/class-admin.php:541
+msgid "Cayman Islands"
+msgstr ""
+
+#: includes/class-admin.php:542
+msgid "Central African Republic"
+msgstr ""
+
+#: includes/class-admin.php:543
+msgid "Chad"
+msgstr ""
+
+#: includes/class-admin.php:544
+msgid "Chile"
+msgstr ""
+
+#: includes/class-admin.php:545
+msgid "China"
+msgstr ""
+
+#: includes/class-admin.php:546
+msgid "Colombia"
+msgstr ""
+
+#: includes/class-admin.php:547
+msgid "Comoros"
+msgstr ""
+
+#: includes/class-admin.php:548
+msgid "Congo (Brazzaville)"
+msgstr ""
+
+#: includes/class-admin.php:549
+msgid "Congo (Kinshasa)"
+msgstr ""
+
+#: includes/class-admin.php:550
+msgid "Cook Islands"
+msgstr ""
+
+#: includes/class-admin.php:551
+msgid "Costa Rica"
+msgstr ""
+
+#: includes/class-admin.php:552
+msgid "Croatia"
+msgstr ""
+
+#: includes/class-admin.php:553
+msgid "Cuba"
+msgstr ""
+
+#: includes/class-admin.php:554
+msgid "Curaçao"
+msgstr ""
+
+#: includes/class-admin.php:555
+msgid "Cyprus"
+msgstr ""
+
+#: includes/class-admin.php:556
+msgid "Czech Republic"
+msgstr ""
+
+#: includes/class-admin.php:557
+msgid "Denmark"
+msgstr ""
+
+#: includes/class-admin.php:558
+msgid "Djibouti"
+msgstr ""
+
+#: includes/class-admin.php:559
+msgid "Dominica"
+msgstr ""
+
+#: includes/class-admin.php:560
+msgid "Dominican Republic"
+msgstr ""
+
+#: includes/class-admin.php:561
+msgid "Ecuador"
+msgstr ""
+
+#: includes/class-admin.php:562
+msgid "Egypt"
+msgstr ""
+
+#: includes/class-admin.php:563
+msgid "El Salvador"
+msgstr ""
+
+#: includes/class-admin.php:564
+msgid "Equatorial Guinea"
+msgstr ""
+
+#: includes/class-admin.php:565
+msgid "Eritrea"
+msgstr ""
+
+#: includes/class-admin.php:566
+msgid "Estonia"
+msgstr ""
+
+#: includes/class-admin.php:567
+msgid "Ethiopia"
+msgstr ""
+
+#: includes/class-admin.php:568
+msgid "Falkland Islands"
+msgstr ""
+
+#: includes/class-admin.php:569
+msgid "Faroe Islands"
+msgstr ""
+
+#: includes/class-admin.php:570
+msgid "Fiji"
+msgstr ""
+
+#: includes/class-admin.php:571
+msgid "Finland"
+msgstr ""
+
+#: includes/class-admin.php:572
+msgid "France"
+msgstr ""
+
+#: includes/class-admin.php:573
+msgid "French Guiana"
+msgstr ""
+
+#: includes/class-admin.php:574
+msgid "French Polynesia"
+msgstr ""
+
+#: includes/class-admin.php:575
+msgid "Gabon"
+msgstr ""
+
+#: includes/class-admin.php:576
+msgid "Gambia"
+msgstr ""
+
+#: includes/class-admin.php:577
+msgid "Georgia"
+msgstr ""
+
+#: includes/class-admin.php:578
+msgid "Germany"
+msgstr ""
+
+#: includes/class-admin.php:579
+msgid "Ghana"
+msgstr ""
+
+#: includes/class-admin.php:580
+msgid "Gibraltar"
+msgstr ""
+
+#: includes/class-admin.php:581
+msgid "Greece"
+msgstr ""
+
+#: includes/class-admin.php:582
+msgid "Greenland"
+msgstr ""
+
+#: includes/class-admin.php:583
+msgid "Grenada"
+msgstr ""
+
+#: includes/class-admin.php:584
+msgid "Guadeloupe / Saint Martin"
+msgstr ""
+
+#: includes/class-admin.php:585
+msgid "Guam"
+msgstr ""
+
+#: includes/class-admin.php:586
+msgid "Guatemala"
+msgstr ""
+
+#: includes/class-admin.php:587
+msgid "Guinea"
+msgstr ""
+
+#: includes/class-admin.php:588
+msgid "Guinea-Bissau"
+msgstr ""
+
+#: includes/class-admin.php:589
+msgid "Guyana"
+msgstr ""
+
+#: includes/class-admin.php:590
+msgid "Haiti"
+msgstr ""
+
+#: includes/class-admin.php:591
+msgid "Honduras"
+msgstr ""
+
+#: includes/class-admin.php:592
+msgid "Hong Kong"
+msgstr ""
+
+#: includes/class-admin.php:593
+msgid "Hungary"
+msgstr ""
+
+#: includes/class-admin.php:594
+msgid "Iceland"
+msgstr ""
+
+#: includes/class-admin.php:595
+msgid "India"
+msgstr ""
+
+#: includes/class-admin.php:596
+msgid "Indonesia"
+msgstr ""
+
+#: includes/class-admin.php:597
+msgid "Iran"
+msgstr ""
+
+#: includes/class-admin.php:598
+msgid "Iraq"
+msgstr ""
+
+#: includes/class-admin.php:599
+msgid "Ireland"
+msgstr ""
+
+#: includes/class-admin.php:600
+msgid "Israel"
+msgstr ""
+
+#: includes/class-admin.php:601
+msgid "Italy"
+msgstr ""
+
+#: includes/class-admin.php:602
+msgid "Ivory Coast"
+msgstr ""
+
+#: includes/class-admin.php:603
+msgid "Jamaica"
+msgstr ""
+
+#: includes/class-admin.php:604
+msgid "Japan"
+msgstr ""
+
+#: includes/class-admin.php:605
+msgid "Jordan"
+msgstr ""
+
+#: includes/class-admin.php:606
+msgid "Kazakhstan / Russia"
+msgstr ""
+
+#: includes/class-admin.php:607
+msgid "Kenya"
+msgstr ""
+
+#: includes/class-admin.php:608
+msgid "Kiribati"
+msgstr ""
+
+#: includes/class-admin.php:609
+msgid "Kosovo"
+msgstr ""
+
+#: includes/class-admin.php:610
+msgid "Kuwait"
+msgstr ""
+
+#: includes/class-admin.php:611
+msgid "Kyrgyzstan"
+msgstr ""
+
+#: includes/class-admin.php:612
+msgid "Laos"
+msgstr ""
+
+#: includes/class-admin.php:613
+msgid "Latvia"
+msgstr ""
+
+#: includes/class-admin.php:614
+msgid "Lebanon"
+msgstr ""
+
+#: includes/class-admin.php:615
+msgid "Lesotho"
+msgstr ""
+
+#: includes/class-admin.php:616
+msgid "Liberia"
+msgstr ""
+
+#: includes/class-admin.php:617
+msgid "Libya"
+msgstr ""
+
+#: includes/class-admin.php:618
+msgid "Liechtenstein"
+msgstr ""
+
+#: includes/class-admin.php:619
+msgid "Lithuania"
+msgstr ""
+
+#: includes/class-admin.php:620
+msgid "Luxembourg"
+msgstr ""
+
+#: includes/class-admin.php:621
+msgid "Macau"
+msgstr ""
+
+#: includes/class-admin.php:622
+msgid "North Macedonia"
+msgstr ""
+
+#: includes/class-admin.php:623
+msgid "Madagascar"
+msgstr ""
+
+#: includes/class-admin.php:624
+msgid "Malawi"
+msgstr ""
+
+#: includes/class-admin.php:625
+msgid "Malaysia"
+msgstr ""
+
+#: includes/class-admin.php:626
+msgid "Maldives"
+msgstr ""
+
+#: includes/class-admin.php:627
+msgid "Mali"
+msgstr ""
+
+#: includes/class-admin.php:628
+msgid "Malta"
+msgstr ""
+
+#: includes/class-admin.php:629
+msgid "Marshall Islands"
+msgstr ""
+
+#: includes/class-admin.php:630
+msgid "Martinique"
+msgstr ""
+
+#: includes/class-admin.php:631
+msgid "Mauritania"
+msgstr ""
+
+#: includes/class-admin.php:632
+msgid "Mauritius"
+msgstr ""
+
+#: includes/class-admin.php:633
+msgid "Réunion / Mayotte"
+msgstr ""
+
+#: includes/class-admin.php:634
+msgid "Mexico"
+msgstr ""
+
+#: includes/class-admin.php:635
+msgid "Micronesia"
+msgstr ""
+
+#: includes/class-admin.php:636
+msgid "Moldova"
+msgstr ""
+
+#: includes/class-admin.php:637
+msgid "Monaco"
+msgstr ""
+
+#: includes/class-admin.php:638
+msgid "Mongolia"
+msgstr ""
+
+#: includes/class-admin.php:639
+msgid "Montenegro"
+msgstr ""
+
+#: includes/class-admin.php:640
+msgid "Montserrat"
+msgstr ""
+
+#: includes/class-admin.php:641
+msgid "Morocco"
+msgstr ""
+
+#: includes/class-admin.php:642
+msgid "Mozambique"
+msgstr ""
+
+#: includes/class-admin.php:643
+msgid "Myanmar"
+msgstr ""
+
+#: includes/class-admin.php:644
+msgid "Namibia"
+msgstr ""
+
+#: includes/class-admin.php:645
+msgid "Nauru"
+msgstr ""
+
+#: includes/class-admin.php:646
+msgid "Nepal"
+msgstr ""
+
+#: includes/class-admin.php:647
+msgid "Netherlands"
+msgstr ""
+
+#: includes/class-admin.php:648
+msgid "New Caledonia"
+msgstr ""
+
+#: includes/class-admin.php:649
+msgid "New Zealand"
+msgstr ""
+
+#: includes/class-admin.php:650
+msgid "Nicaragua"
+msgstr ""
+
+#: includes/class-admin.php:651
+msgid "Niger"
+msgstr ""
+
+#: includes/class-admin.php:652
+msgid "Nigeria"
+msgstr ""
+
+#: includes/class-admin.php:653
+msgid "Niue"
+msgstr ""
+
+#: includes/class-admin.php:654
+msgid "Norfolk Island"
+msgstr ""
+
+#: includes/class-admin.php:655
+msgid "North Korea"
+msgstr ""
+
+#: includes/class-admin.php:656
+msgid "Northern Mariana Islands"
+msgstr ""
+
+#: includes/class-admin.php:657
+msgid "Norway"
+msgstr ""
+
+#: includes/class-admin.php:658
+msgid "Oman"
+msgstr ""
+
+#: includes/class-admin.php:659
+msgid "Pakistan"
+msgstr ""
+
+#: includes/class-admin.php:660
+msgid "Palau"
+msgstr ""
+
+#: includes/class-admin.php:661
+msgid "Palestine"
+msgstr ""
+
+#: includes/class-admin.php:662
+msgid "Panama"
+msgstr ""
+
+#: includes/class-admin.php:663
+msgid "Papua New Guinea"
+msgstr ""
+
+#: includes/class-admin.php:664
+msgid "Paraguay"
+msgstr ""
+
+#: includes/class-admin.php:665
+msgid "Peru"
+msgstr ""
+
+#: includes/class-admin.php:666
+msgid "Philippines"
+msgstr ""
+
+#: includes/class-admin.php:667
+msgid "Poland"
+msgstr ""
+
+#: includes/class-admin.php:668
+msgid "Portugal"
+msgstr ""
+
+#: includes/class-admin.php:669
+msgid "Puerto Rico"
+msgstr ""
+
+#: includes/class-admin.php:670
+msgid "Qatar"
+msgstr ""
+
+#: includes/class-admin.php:671
+msgid "Romania"
+msgstr ""
+
+#: includes/class-admin.php:672
+msgid "Rwanda"
+msgstr ""
+
+#: includes/class-admin.php:673
+msgid "Saint Helena"
+msgstr ""
+
+#: includes/class-admin.php:674
+msgid "Saint Kitts and Nevis"
+msgstr ""
+
+#: includes/class-admin.php:675
+msgid "Saint Lucia"
+msgstr ""
+
+#: includes/class-admin.php:676
+msgid "Saint Pierre and Miquelon"
+msgstr ""
+
+#: includes/class-admin.php:677
+msgid "Saint Vincent and the Grenadines"
+msgstr ""
+
+#: includes/class-admin.php:678
+msgid "Samoa"
+msgstr ""
+
+#: includes/class-admin.php:679
+msgid "San Marino"
+msgstr ""
+
+#: includes/class-admin.php:680
+msgid "São Tomé and Príncipe"
+msgstr ""
+
+#: includes/class-admin.php:681
+msgid "Saudi Arabia"
+msgstr ""
+
+#: includes/class-admin.php:682
+msgid "Senegal"
+msgstr ""
+
+#: includes/class-admin.php:683
+msgid "Serbia"
+msgstr ""
+
+#: includes/class-admin.php:684
+msgid "Seychelles"
+msgstr ""
+
+#: includes/class-admin.php:685
+msgid "Sierra Leone"
+msgstr ""
+
+#: includes/class-admin.php:686
+msgid "Singapore"
+msgstr ""
+
+#: includes/class-admin.php:687
+msgid "Sint Maarten"
+msgstr ""
+
+#: includes/class-admin.php:688
+msgid "Slovakia"
+msgstr ""
+
+#: includes/class-admin.php:689
+msgid "Slovenia"
+msgstr ""
+
+#: includes/class-admin.php:690
+msgid "Solomon Islands"
+msgstr ""
+
+#: includes/class-admin.php:691
+msgid "Somalia"
+msgstr ""
+
+#: includes/class-admin.php:692
+msgid "South Africa"
+msgstr ""
+
+#: includes/class-admin.php:693
+msgid "South Korea"
+msgstr ""
+
+#: includes/class-admin.php:694
+msgid "South Sudan"
+msgstr ""
+
+#: includes/class-admin.php:695
+msgid "Spain"
+msgstr ""
+
+#: includes/class-admin.php:696
+msgid "Sri Lanka"
+msgstr ""
+
+#: includes/class-admin.php:697
+msgid "Sudan"
+msgstr ""
+
+#: includes/class-admin.php:698
+msgid "Suriname"
+msgstr ""
+
+#: includes/class-admin.php:699
+msgid "Eswatini"
+msgstr ""
+
+#: includes/class-admin.php:700
+msgid "Sweden"
+msgstr ""
+
+#: includes/class-admin.php:701
+msgid "Switzerland"
+msgstr ""
+
+#: includes/class-admin.php:702
+msgid "Syria"
+msgstr ""
+
+#: includes/class-admin.php:703
+msgid "Taiwan"
+msgstr ""
+
+#: includes/class-admin.php:704
+msgid "Tajikistan"
+msgstr ""
+
+#: includes/class-admin.php:705
+msgid "Tanzania"
+msgstr ""
+
+#: includes/class-admin.php:706
+msgid "Thailand"
+msgstr ""
+
+#: includes/class-admin.php:707
+msgid "Timor-Leste"
+msgstr ""
+
+#: includes/class-admin.php:708
+msgid "Togo"
+msgstr ""
+
+#: includes/class-admin.php:709
+msgid "Tokelau"
+msgstr ""
+
+#: includes/class-admin.php:710
+msgid "Tonga"
+msgstr ""
+
+#: includes/class-admin.php:711
+msgid "Trinidad and Tobago"
+msgstr ""
+
+#: includes/class-admin.php:712
+msgid "Tunisia"
+msgstr ""
+
+#: includes/class-admin.php:713
+msgid "Turkey"
+msgstr ""
+
+#: includes/class-admin.php:714
+msgid "Turkmenistan"
+msgstr ""
+
+#: includes/class-admin.php:715
+msgid "Turks and Caicos Islands"
+msgstr ""
+
+#: includes/class-admin.php:716
+msgid "Tuvalu"
+msgstr ""
+
+#: includes/class-admin.php:717
+msgid "Uganda"
+msgstr ""
+
+#: includes/class-admin.php:718
+msgid "Ukraine"
+msgstr ""
+
+#: includes/class-admin.php:719
+msgid "United Arab Emirates"
+msgstr ""
+
+#: includes/class-admin.php:720
+msgid "United Kingdom"
+msgstr ""
+
+#: includes/class-admin.php:721
+msgid "Uruguay"
+msgstr ""
+
+#: includes/class-admin.php:722
+msgid "US Virgin Islands"
+msgstr ""
+
+#: includes/class-admin.php:723
+msgid "Uzbekistan"
+msgstr ""
+
+#: includes/class-admin.php:724
+msgid "Vanuatu"
+msgstr ""
+
+#: includes/class-admin.php:725
+msgid "Venezuela"
+msgstr ""
+
+#: includes/class-admin.php:726
+msgid "Vietnam"
+msgstr ""
+
+#: includes/class-admin.php:727
+msgid "Wallis and Futuna"
+msgstr ""
+
+#: includes/class-admin.php:728
+msgid "Yemen"
+msgstr ""
+
+#: includes/class-admin.php:729
+msgid "Zambia"
+msgstr ""
+
+#: includes/class-admin.php:730
+msgid "Zimbabwe"
+msgstr ""
+
+#: includes/class-core.php:53
+msgid "Redirecting to WhatsApp..."
+msgstr ""
+
+#: includes/class-core.php:54
+msgid "We're connecting you with our team to confirm your order details."
+msgstr ""
+
+#: includes/class-core.php:55
+msgid "Send order via WhatsApp"
+msgstr ""
+
+#: includes/class-core.php:56
+msgid "You will be redirected in %s seconds"
+msgstr ""
+
+#: includes/class-core.php:57
+msgid "If you are not redirected automatically, click the button above."
+msgstr ""
+
+#: includes/class-whatsapp.php:162
+msgid "Contact us on WhatsApp"
+msgstr ""
